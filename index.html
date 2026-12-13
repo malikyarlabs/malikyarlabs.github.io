@@ -26,6 +26,45 @@
   <link rel="stylesheet" href="assets/css/style.css">
   <script src="assets/js/main.js" defer></script>
 </head>
+
+  <style>
+    /* Center desktop navigation */
+    @media (min-width: 1001px) {
+
+        .site-header .nav {
+            position: relative !important;
+            display: grid !important;
+            grid-template-columns: 1fr auto 1fr !important;
+            align-items: center !important;
+            gap: 0 !important;
+        }
+
+        .site-header .nav > .brand {
+            grid-column: 1 !important;
+            justify-self: start !important;
+        }
+
+        .site-header .nav > .nav-links {
+            position: static !important;
+            grid-column: 2 !important;
+            justify-self: center !important;
+            width: max-content !important;
+            display: flex !important;
+            justify-content: center !important;
+            flex-wrap: nowrap !important;
+            gap: 6px;
+        }
+
+        .site-header .nav-links > .github-link {
+            position: absolute !important;
+            right: 0 !important;
+            top: 50% !important;
+            transform: translateY(-50%) !important;
+            margin: 0 !important;
+        }
+    }
+</style>
+  
 <body>
   <a class="skip-link" href="#main">Skip to content</a>
   <header class="site-header">
