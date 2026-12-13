@@ -85,32 +85,3 @@
     margin-left: 0;
   }
 }
-/* Center the desktop navigation menu */
-@media (min-width: 1001px) {
-    .site-header .nav {
-        display: grid;
-        grid-template-columns: 1fr auto 1fr;
-        align-items: center;
-        position: relative;
-    }
-
-    .site-header .brand {
-        grid-column: 1;
-        justify-self: start;
-    }
-
-    .site-header .nav-links {
-        grid-column: 2;
-        justify-content: center;
-        flex-wrap: nowrap;
-        position: static;
-    }
-
-    .site-header .nav-links .github-link {
-        position: absolute;
-        right: 0;
-        top: 50%;
-        transform: translateY(-50%);
-        margin-left: 0;
-    }
-}
