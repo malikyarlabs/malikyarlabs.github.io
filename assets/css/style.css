@@ -58,3 +58,30 @@
 @media(max-width:790px){.next-sections{gap:34px}.heading-note{font-size:.8rem}.floating-top{width:44px;height:44px;bottom:12px;right:12px}.nav-links.open{max-height:calc(100dvh - 80px);overflow:auto;overscroll-behavior:contain}.menu-toggle{min-width:44px;min-height:44px}}
 @media(prefers-reduced-motion:reduce){.hero-copy,.hero-visual,.section-enter{animation:none!important}.floating-top:hover{transform:none}.scroll-progress span{transition:none}}
 @media(forced-colors:active){.hero h1 span{background:none;-webkit-text-fill-color:currentColor;color:CanvasText}.button,.tech-chip,.project-card,.service-card{border:1px solid ButtonText}}
+
+
+/* Center the main navigation on desktop, independently of the side items. */
+@media (min-width: 1001px) {
+  .site-header .nav {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) auto minmax(0, 1fr);
+    align-items: center;
+    gap: 22px;
+  }
+  .site-header .brand {
+    grid-column: 1;
+    justify-self: start;
+  }
+  .site-header .nav-links {
+    grid-column: 2;
+    justify-content: center;
+    flex-wrap: nowrap;
+  }
+  .site-header .nav-links .github-link {
+    position: absolute;
+    right: 0;
+    top: 50%;
+    transform: translateY(-50%);
+    margin-left: 0;
+  }
+}
